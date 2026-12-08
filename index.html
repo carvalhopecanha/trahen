@@ -3,294 +3,227 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Trahen">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Trahen — bonés e equipamento para quem vive a trilha, a natureza e a aventura.">
     <meta name="author" content="Thiago C. Peçanha">
+    <meta name="theme-color" content="#1b261f">
 
-    <title>Trahen</title>
+    <title>Trahen — Feito para a trilha</title>
 
     <link rel="canonical" href="https://www.trahen.com.br/">
-    <!-- Bootstrap core CSS -->
-    <link href="lib/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Favicons -->
-    <link href="img/SVG/ico.svg" rel="icon">
+    <link href="img/SVG/ico.svg" rel="icon" type="image/svg+xml">
     <link href="img/SVG/ico.svg" rel="apple-touch-icon">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-    <!-- slider -->
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 
     <link href="css/style.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="starter-template.css" rel="stylesheet">
-
-    <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" data-auto-replace-svg="nest"></script>
 </head>
-
 
 <body>
 
-    <header class="fog">
-        <!-- Imagem -->
-        <div class="absolute-bg"></div>
-        <div class="fog-container">
-            <div class="fog-img fog-img-first"></div>
-            <div class="fog-img fog-img-second"></div>
-        </div>
-        <div class="title">
-            <img src="img/SVG/trahenOKb.svg" style="width: 50%; height: auto;" alt="" class="d-inline-block align-middle resposive">
-        <!--    <a href="#ini" class=" btn-posi btn-get-started "><i class="fas fa-chevron-down"></i></a>-->
-        
-        </div>
+    <!-- Símbolo da marca reutilizável -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="mark" viewBox="0 0 61.83 35.08">
+                <rect x="42.67" y="-4.65" width="4.64" height="42.98" transform="translate(88.71 -3.07) rotate(135)" />
+                <rect x="15.57" y="-4.65" width="4.64" height="42.98" transform="translate(17.14 -7.72) rotate(45)" />
+                <rect x="23.74" y="-3.24" width="4.64" height="42.98" transform="translate(57.38 12.72) rotate(135)" />
+                <rect x="5.58" y="0.46" width="4.64" height="17.69" transform="translate(8.89 -2.86) rotate(45)" />
+            </symbol>
+            <symbol id="logo" viewBox="0 0 244.98 35.08">
+                <use href="#mark" width="61.83" height="35.08" />
+                <path d="M87.57,30.25H82.72l-.06-17.66H73.53V9.13h23.2v3.46H87.57Z" />
+                <path d="M113.79,21.87h-4.1l-.06,8.38h-4.82V9.13h12.38c5,0,8.62,2.53,8.62,6.18,0,3.37-3.19,6-7,6.38l.36.12,6.36,8.08v.36h-4.85S115.81,24.1,113.79,21.87Zm3.58-9.22h-7.68V18.2l7.32.06c2.71,0,4.31-1.33,4.31-2.89S120.12,12.65,117.37,12.65Z" />
+                <path d="M150.25,25.52l-10.46,0-2.23,4.7h-4.64l10.4-21.18h4l10,21.18h-4.79Zm-5.19-11.3-3.73,7.9h7.41l-3.65-7.9Z" />
+                <path d="M180.83,21.87H169.77v8.38h-4.88V9.13h4.91v9h11v-9h4.91V30.25h-4.91Z" />
+                <path d="M195,9.13h18.66v3.46H199.87v5.52h11.82v3.34H199.87v5.31H214v3.49H195Z" />
+                <path d="M227.78,16.93V30.25H223V9.13h2.83l14.43,12.68V9.13H245V30.25h-2.13Z" />
+            </symbol>
+        </defs>
+    </svg>
 
-        <img src="img/barr2.png" width="100%" alt="" class=" barr ">
-        
-        
-
-
-
+    <!-- ========== Header ========== -->
+    <header class="topbar" id="topbar">
+        <a href="#inicio" class="topbar__brand" aria-label="Trahen — início">
+            <svg class="topbar__logo" aria-hidden="true"><use href="#logo" /></svg>
+        </a>
+        <nav class="topbar__nav" aria-label="Principal">
+            <a href="#sobre">Sobre</a>
+            <a href="#trilha">Nossa trilha</a>
+            <a href="#produto">Boné</a>
+        </nav>
+        <a href="https://www.trahen.store" class="btn btn--store" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18l-1.5 11h-15zM8 9V7a4 4 0 0 1 8 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /></svg>
+            Loja
+        </a>
     </header>
-    <!-- Navbar -->
-    <nav id="ini" class="navbar   sticky-top">
-        <div class="container">
-            <a href="#" class="navbar-brand">
-                <img src="img/TrahenP.png" width="200" alt="" class="d-inline-block align-middle mr-2">
-            </a>
-            <input type="checkbox" id="active">
-            <label for="active" class="menu-btn"> <i class="fas fa-bars"></i> </label>
-            <div class="wrapper">
-                <ul class="menu">
-                    <li><a href="">Início</a></li>
-                    <li><a href="">Loja</a></li>
-                    <li><a href="">Produtos</a></li>
-                    <li><a href="">Contato</a></li>
-                </ul>
 
+    <main>
 
+        <!-- ========== Hero com nuvens ========== -->
+        <section class="hero" id="inicio" data-parallax-root>
+            <div class="hero__bg" data-depth="0.25" style="background-image:url('img/bg1.png')"></div>
+            <div class="fog fog--back" data-depth="0.4">
+                <div class="fog__layer fog__layer--a"></div>
+                <div class="fog__layer fog__layer--b"></div>
             </div>
-        </div>
-    </nav>
-    <main role="main" class=" ">
-
-        <!-- ========== Seção ver loja ========== -->
-        <section class="">
-            <div class="container-fluid ">
-                <div class="row loja ">
-
-                    <div class="   colunaimglj text-center">
-                        <div class="imglj">
-
-                        </div>
-                     <!--    <img src="img/imgloja.jpg" width="100%" alt="" class="d-inline-block align-middle"> -->
-                    </div>
-                    <div class=" colunalj ">
-                    <div class="bglj">
-                        <div class="ljtxt">
-                            <p class="sjbv">SEJA BEM-VINDO À TRAHEN</p>
-                        <h2 class="h2text">Visite nossa Loja e conheça nossos produtos</h2>
-                        <p class="ptxt">Estamos desenvolvendo nossos produtos com muita qualidade sempre atendo aos mínimos detalhes. Não deixe de passar na loja e conferir nossos produtos.</p>
-           
-                            <a href="http://www.trahen.store" class="btn   btnloja" role="button" aria-pressed="true"><i class="fas fa-shopping-bag"></i> Loja</a>
-                        
-                    </div>
-                </div>
-                    </div>
-
-                   
-                </div>
+            <div class="hero__content" data-depth="0.55">
+                <p class="eyebrow eyebrow--light reveal">Seja bem-vindo à</p>
+                <h1 class="hero__title reveal">
+                    <span class="visually-hidden">Trahen</span>
+                    <svg class="hero__logo" aria-hidden="true"><use href="#logo" /></svg>
+                </h1>
+                <p class="hero__tagline reveal">Feito para quem vai além da trilha.</p>
+                <a href="https://www.trahen.store" class="btn btn--light reveal" target="_blank" rel="noopener">Conheça a loja</a>
             </div>
-
-
-
-        </section>
-        
-
-       
-
-        <!-- ========== Seção Slider ========== -->
-
-
-        <section class="bgslider  bgs p-5">
-            <div class="text-center m-4">
-            <h2 class="m-0"> Escolha a sua Aventura</h2>
-            <img src="img/SVG/hrT.svg" width="10%" alt="" class="d-inline-block align-middle ">
-            
-        </div>
-            <div class="container">
-                <div class="swiper-container">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide imgslide" style="background-image: url( img/Slider/aventura.jpg);">
-                          <h3 class="txtslide ">Aventura  </h3>
-                            <img src="img/SVG/hrT2.svg" width="10%" alt="" class="hrT">
-                        </div>
-
-                        <div class="swiper-slide imgslide" style="background-image: url( img/Slider/urbano.jpg);">
-                            <h3 class="txtslide">Urbano </h3>
-                            <img src="img/SVG/hrT2.svg" width="10%" alt="" class="hrT">
-                         </div>
-
-                        <div class="swiper-slide imgslide" style="background-image: url( img/Slider/bushcraft.jpg);">
-                            <h3 class="txtslide">Bushcraft </h3>
-                            <img src="img/SVG/hrT2.svg" width="10%" alt="" class="hrT">
-                        </div>
-
-                        <div class="swiper-slide imgslide" style="background-image: url( img/Slider/sobrbush.jpg);">
-                            <h3 class="txtslide">Sobrevivência</h3>
-                            <img src="img/SVG/hrT2.svg" width="10%" alt="" class="hrT">
-                        </div>
-                        <div class="swiper-slide imgslide" style="background-image: url( img/Slider/trilha.jpg);">
-                            <h3 class="txtslide">Trilha</h3>
-                            <img src="img/SVG/hrT2.svg" width="10%" alt="" class="hrT">
-                        </div>
-                        <div class="swiper-slide imgslide" style="background-image: url( img/Slider/nture.jpg);">
-                            <h3 class="txtslide">Natureza</h3>
-                            <img src="img/SVG/hrT2.svg" width="10%" alt="" class="hrT">
-                        </div>
-
-
-                    </div>
-                   <!--   <div class="swiper-pagination"></div>
-                    <div class="swiper-button-prev"></div>
-                    <div class="swiper-button-next"></div> -->
-              
-
-                </div>
+            <div class="fog fog--front" data-depth="0.8">
+                <div class="fog__layer fog__layer--c"></div>
             </div>
-
+            <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo"><span></span></a>
         </section>
 
-
-
-
-
-        <!-- ========== Seção Produtos ========== -->
-        <section class=" ">
-            <div class="container ">
-                <div class="row mt-5">
-                    <div class="col-lg-6  text-center ">
-                        <img src="img/Produtos/CAMISETATEST.png" width="200" alt="" class="d-inline-block align-middle ">
-                    </div>
-                    <div class="col-lg-6">
-                        <h4>Lorem</h4>
-                    </div>
-                </div>
-
-
-
-                <div class="mt-5">
-
-
-
-
-
-
-
-
-                <div class="card-deck">
-                    <div class="card">
-                      <img src="img/Produtos/bonetest.png" class="card-img-top" alt="...">
-                      <div class="card-body">
-                        <h5 class="card-title">Boné</h5>
-                        <p class="card-text">Boné...</p>
-                        <p class="card-text"><small class="text-muted"> </small></p>
-                      </div>
-                    </div>
-                    <div class="card">
-                      <img src="img/Produtos/PULSEIRATEST.png" class="card-img-top" alt="...">
-                      <div class="card-body">
-                        <h5 class="card-title">Pulseira</h5>
-                        <p class="card-text">Acessório para...</p>
-                        <p class="card-text"><small class="text-muted"> </small></p>
-                      </div>
-                    </div>
-                    <div class="card">
-                      <img src="img/Produtos/PULSEIRATEST.png"  class="card-img-top" alt="...">
-                      <div class="card-body">
-                        <h5 class="card-title">Camiseta</h5>
-                        <p class="card-text">Excelente para exploração</p>
-                        <p class="card-text"><small class="text-muted"> </small></p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!--        antigos produtos
-
-                <div class="row mt-5">
-                    <div class="col-lg-6">
-                        <h4>Lorem</h4>
-                    </div>
-                    <div class="col-lg-6  ">
-                        <img src="img/Produtos/bonetest.png" width="200" alt="" class="d-inline-block align-middle ">
-                    </div>
-                </div>
-                <div class="row mt-5">
-                    <div class="col-lg-6  ">
-                        <img src="img/Produtos/PULSEIRATEST.png" width="200" alt="" class="d-inline-block align-middle ">
-                    </div>
-                    <div class="col-lg-6">
-                        <h4>Lorem</h4>
-                    </div>
-                </div>
-            </div>
-
-
--->            
-
-
+        <!-- ========== Marca ========== -->
+        <section class="intro topo" id="sobre">
+            <svg class="intro__mark reveal" aria-hidden="true"><use href="#mark" /></svg>
         </section>
 
-        <section>
-
-            <img src="img/bg2.png" width="100%" alt="" class="d-inline-block align-middle ">
-
-
+        <!-- ========== Manifesto ========== -->
+        <section class="manifesto">
+            <p class="manifesto__text" data-words>
+                Nascemos na trilha. Cada peça Trahen é pensada para aguentar o caminho com você, com a força
+                de quem não recua e a confiança de quem sabe voltar.
+            </p>
         </section>
 
-        <footer>
-            <div class="bgrodape">
-                <div class="text-center">
+        <!-- ========== Valores ========== -->
+        <section class="values" aria-label="O que nos move">
+            <div class="values__field">
+                <figure class="bubble bubble--lg" style="--x:12%;--y:14%;--d:0s"><span style="background-image:url('img/Slider/nture.jpg')"></span><figcaption>Natureza</figcaption></figure>
+                <figure class="bubble bubble--sm" style="--x:34%;--y:30%;--d:-2s"><span style="background-image:url('img/Slider/hunter.jpg')"></span><figcaption>Caça</figcaption></figure>
+                <figure class="bubble bubble--lg" style="--x:54%;--y:4%;--d:-4s"><span style="background-image:url('img/Slider/trilha.jpg')"></span><figcaption>Trilha</figcaption></figure>
+                <figure class="bubble bubble--sm" style="--x:82%;--y:18%;--d:-1s"><span style="background-image:url('img/Slider/urbano.jpg')"></span><figcaption>Urbano</figcaption></figure>
+                <figure class="bubble bubble--sm" style="--x:10%;--y:62%;--d:-3s"><span style="background-image:url('img/Slider/sobrbush.jpg')"></span><figcaption>Força</figcaption></figure>
+                <figure class="bubble bubble--lg" style="--x:36%;--y:58%;--d:-5s"><span style="background-image:url('img/Slider/aventura.jpg')"></span><figcaption>Aventura</figcaption></figure>
+                <figure class="bubble bubble--sm" style="--x:62%;--y:54%;--d:-2.5s"><span style="background-image:url('img/Slider/bushcraft.jpg')"></span><figcaption>Bushcraft</figcaption></figure>
+                <figure class="bubble bubble--lg" style="--x:80%;--y:60%;--d:-1.5s"><span style="background-image:url('img/imglj2.png')"></span><figcaption>Segurança</figcaption></figure>
+            </div>
+        </section>
 
-                    <img src="img/SVG/trahenOKb.svg" style="width: 30%; height: auto;" alt="" class="d-inline-block align-middle resposive m-5  ">
+        <!-- ========== Trilha ========== -->
+        <section class="trail" id="trilha">
+            <svg class="trail__path" aria-hidden="true">
+                <defs>
+                    <mask id="trailMask" maskUnits="userSpaceOnUse">
+                        <path id="trailReveal" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+                    </mask>
+                </defs>
+                <path id="trailLine" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="14 12" stroke-linecap="round" mask="url(#trailMask)" />
+            </svg>
+
+            <div class="trail__head">
+                <p class="eyebrow">Nossa trilha</p>
+                <h2 class="section-title">Do primeiro passo<br>ao topo</h2>
+            </div>
+
+            <article class="step">
+                <div class="step__media reveal"><img src="img/Slider/trilha.jpg" alt="Trilheiro caminhando na mata" loading="lazy"></div>
+                <div class="step__body reveal">
+                    <span class="pin" data-pin>01</span>
+                    <h3>A ideia</h3>
+                    <p>A Trahen surgiu do gosto por estar ao ar livre: trilhas, acampamentos e bushcraft. Queríamos
+                        equipamento que acompanhasse esse estilo de vida, sem frescura.</p>
                 </div>
+            </article>
 
+            <article class="step step--reverse">
+                <div class="step__media reveal"><img src="img/Slider/bushcraft.jpg" alt="Faca de bushcraft sobre folhas secas" loading="lazy"></div>
+                <div class="step__body reveal">
+                    <span class="pin" data-pin>02</span>
+                    <h3>Os detalhes</h3>
+                    <p>Desenvolvemos cada produto com calma, atentos aos mínimos detalhes: material, acabamento e
+                        conforto para o uso de verdade.</p>
+                </div>
+            </article>
+
+            <article class="step">
+                <div class="step__media reveal"><img src="img/Slider/aventura.jpg" alt="Paisagem de aventura nas montanhas" loading="lazy"></div>
+                <div class="step__body reveal">
+                    <span class="pin" data-pin>03</span>
+                    <h3>O primeiro equipamento</h3>
+                    <p>O resultado é o nosso boné: o primeiro item da linha Trahen, feito para sol, poeira e
+                        quilômetros de caminho.</p>
+                </div>
+            </article>
+
+            <div class="trail__end"><span class="pin pin--end" data-pin><svg aria-hidden="true"><use href="#mark" /></svg></span></div>
+        </section>
+
+        <!-- ========== Produto ========== -->
+        <section class="product topo topo--dark" id="produto">
+            <div class="product__inner">
+                <div class="product__media reveal">
+                    <div class="product__disc"></div>
+                    <img src="img/Produtos/bonetest.png" alt="Boné Trahen camuflado escuro" loading="lazy">
+                </div>
+                <div class="product__body reveal">
+                    <p class="eyebrow">Nosso produto</p>
+                    <h2 class="section-title section-title--light">Boné Trahen</h2>
+                    <p class="product__lead">Camuflado escuro, painel frontal para patch e aba curva. Um boné feito
+                        para acompanhar você do asfalto à trilha.</p>
+                    <ul class="product__features">
+                        <li>Estampa camuflada</li>
+                        <li>Painel frontal para patch</li>
+                        <li>Aba curva</li>
+                        <li>Uso urbano e outdoor</li>
+                    </ul>
+                    <a href="https://www.trahen.store" class="btn btn--store btn--lg" target="_blank" rel="noopener">Comprar na loja</a>
+                    <p class="product__note">Novos produtos estão a caminho.</p>
+                </div>
             </div>
+        </section>
 
+        <!-- ========== Fechamento com nuvens ========== -->
+        <section class="hero hero--closing" data-parallax-root>
+            <div class="hero__bg" data-depth="0.2" style="background-image:url('img/bg1.png')"></div>
+            <div class="fog fog--back" data-depth="0.35">
+                <div class="fog__layer fog__layer--a"></div>
+                <div class="fog__layer fog__layer--b"></div>
             </div>
-        </footer>
-
-
+            <div class="hero__content" data-depth="0.5">
+                <svg class="hero__logo hero__logo--sm reveal" aria-hidden="true"><use href="#logo" /></svg>
+                <p class="hero__tagline reveal">Escolha a sua aventura.</p>
+                <a href="https://www.trahen.store" class="btn btn--light reveal" target="_blank" rel="noopener">Ir para a loja</a>
+            </div>
+        </section>
     </main>
-    <!--  
 
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-    crossorigin="anonymous"></script>-->
+    <!-- ========== Rodapé ========== -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <svg class="footer__logo" aria-label="Trahen"><use href="#logo" /></svg>
+            <div class="footer__col">
+                <h4>Produto</h4>
+                <a href="#produto">Bonés</a>
+            </div>
+            <div class="footer__col">
+                <h4>Loja</h4>
+                <a href="https://www.trahen.store" target="_blank" rel="noopener">trahen.store</a>
+            </div>
+            <div class="footer__col">
+                <h4>Contato</h4>
+                <a href="mailto:contato@trahen.com.br">contato@trahen.com.br</a>
+                <a href="https://www.instagram.com/trahen" target="_blank" rel="noopener" class="footer__social">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" /></svg>
+                    Instagram
+                </a>
+            </div>
+        </div>
+        <p class="footer__copy">© <span id="year"></span> Trahen. Todos os direitos reservados.</p>
+    </footer>
 
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-    <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
     <script src="js/script.js"></script>
-
-
-
 </body>
 
 </html>
