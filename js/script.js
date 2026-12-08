@@ -118,4 +118,5 @@
 
     buildTrail();
     onScroll();
+    window.trahenReady = true;
 })();

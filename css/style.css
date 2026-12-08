@@ -332,11 +332,11 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.1; }
     text-transform: uppercase;
     color: var(--sand);
 }
-.manifesto__text .w {
+.js .manifesto__text .w {
     opacity: .14;
     transition: opacity .4s;
 }
-.manifesto__text .w.on { opacity: 1; }
+.js .manifesto__text .w.on { opacity: 1; }
 
 /* ---------- Valores (bolhas) ---------- */
 
@@ -623,15 +623,16 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.1; }
 
 /* ---------- Animações de entrada ---------- */
 
-.reveal {
+/* só esconde se o JS estiver ativo; sem JS o conteúdo aparece normalmente */
+.js .reveal {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity .9s var(--ease), transform .9s var(--ease);
 }
-.reveal.is-in { opacity: 1; transform: none; }
-.hero .reveal:nth-child(2) { transition-delay: .15s; }
-.hero .reveal:nth-child(3) { transition-delay: .35s; }
-.hero .reveal:nth-child(4) { transition-delay: .5s; }
+.js .reveal.is-in { opacity: 1; transform: none; }
+.js .hero .reveal:nth-child(2) { transition-delay: .15s; }
+.js .hero .reveal:nth-child(3) { transition-delay: .35s; }
+.js .hero .reveal:nth-child(4) { transition-delay: .5s; }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
@@ -639,6 +640,6 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.1; }
         transition: none !important;
     }
     html { scroll-behavior: auto; }
-    .reveal { opacity: 1; transform: none; }
-    .manifesto__text .w { opacity: 1; }
+    .js .reveal { opacity: 1; transform: none; }
+    .js .manifesto__text .w { opacity: 1; }
 }
